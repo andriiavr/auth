@@ -1,0 +1,7 @@
+export const LoginView = () => {
+    return (
+        <>
+        
+        </>
+    )
+}
