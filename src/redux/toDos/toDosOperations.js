@@ -1,6 +1,6 @@
 import axios from 'axios';
 import { createAsyncThunk } from '@reduxjs/toolkit';
-import { getErrorMessage } from '../auth/auth-operations';
+import { getErrorMessage } from '../auth/authOperations';
 
 // GET @ /tasks
 const fetchTodos = createAsyncThunk(

@@ -58,5 +58,5 @@ const toDosSlice = createSlice({
   },
 });
 
-export const { toDosReducer } = toDosSlice.reducer;
+export default toDosSlice.reducer;
 export const { changeFilter } = toDosSlice.actions;
